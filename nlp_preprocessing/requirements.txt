@@ -1,0 +1,30 @@
+# Core dependencies for Clinical Trial Feature Engineering Pipeline
+openai>=1.0.0
+pandas>=1.5.0
+numpy>=1.20.0
+tqdm>=4.64.0
+
+# Configuration management
+PyYAML>=6.0
+python-dotenv>=1.0.0
+
+# Data processing and storage
+pyarrow>=10.0.0  # For parquet support
+sqlalchemy>=2.0.0  # For SQLite support
+
+# Concurrency and async
+backoff>=2.2.0  # For retry logic with exponential backoff
+
+# Logging and monitoring
+structlog>=22.0.0  # For structured logging
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0
+
+# Optional: Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
