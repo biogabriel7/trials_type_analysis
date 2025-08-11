@@ -1,0 +1,447 @@
+trial_id,trial_title,phase,study_design,num_arms,control_type,blinding,randomization,is_multicenter,has_extension_phase,is_dose_escalation,study_duration_weeks,intervention_category,specific_interventions,is_drug_trial,is_device_trial,is_cell_therapy,route_of_administration,requires_surgery,home_use_capable,is_repurposed_drug,combination_therapy,disease_stage_requirement,symptom_duration_max_months,min_age,max_age,min_alsfrs_r_score,min_fvc_percent,requires_genetic_testing,bulbar_onset_allowed,requires_riluzole_stable,requires_caregiver,allows_ventilation,pregnancy_excluded,primary_endpoint_category,measures_alsfrs_r,alsfrs_r_as_primary,measures_survival,measures_respiratory,measures_muscle_strength,measures_quality_of_life,has_biomarker_endpoints,has_pk_pd_endpoints,uses_patient_reported_outcomes,num_primary_endpoints,num_secondary_endpoints,title_length_words,title_has_phase,title_has_acronym,num_inclusion_criteria,num_exclusion_criteria,num_treatment_arms,complexity_score,enrollment_difficulty,Trial Status,Trial Results,Actual Accrual (% of Target),Sponsor/Collaborator Type,Sponsor/Collaborator: Parent HQ Country,Primary Tested Drug: Mechanism Of Action,Primary Tested Drug: Target,Primary Tested Drug: Therapeutic Class,Enrollment Duration (Mos.),Treatment Duration (Mos.),Trial Region,Countries Count,Reported Sites,reached_phase_3_plus
+635306,Volume Targeted Versus Pressure Targeted Non-invasive Ventilation in Amyotrophic Lateral Sclerosis: a Randomised Control Trial.,not_specified,parallel,2.0,active_comparator,not_specified,randomized,False,False,False,13.0,device,"['Intelligent Volume-Assured Pressure Support (iVAPS-AE)', 'Spontaneous Timed (ST) mode NIV']",False,True,False,na,False,True,False,False,any,,,,,,False,True,False,False,True,False,functional,True,False,False,True,False,True,False,False,True,1,3.0,15,False,False,5,4,2,0,0,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+635211,Efficacy of Transcranial Static Magnetic Field Stimulation (tSMS) in Amyotrophic Lateral Sclerosis (ALS).,not_specified,parallel,2.0,sham,double_blind,randomized,False,False,False,39.0,device,"['real tSMS', 'sham tSMS']",False,True,False,na,False,True,False,False,early,24.0,18.0,75.0,30.0,80.0,False,False,True,False,False,True,functional,True,True,False,False,False,False,True,False,False,1,4.0,13,False,True,7,8,2,15,45,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,2.0,0
+635077,Exploring the Electro-mechanical Coupling of Fasciculations in Motor Neuron Disease Using Surface Electromyography and Ultrasound: a Feasibility Study,feasibility,parallel,2.0,active_comparator,not_specified,not_specified,False,False,False,52.0,device,"['High-density surface EMG', 'Ultrasound']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,False,biomarker,False,False,False,False,False,False,True,False,False,1,2.0,18,False,False,0,0,2,15,0,Completed,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+634431,PRIME: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for the Control of External Devices,feasibility,single_arm,1.0,none,open_label,non_randomized,False,True,False,72.0,device,"['Neuralink N1 Implant', 'R1 Robot']",False,True,False,na,True,False,False,False,advanced,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,2,2.0,18,False,True,4,13,1,20,25,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,2.0,0
+634368,Safety and Feasibility of the EyeControl Device (Eye-based Communication Device) for ALS Patients,feasibility,parallel,2.0,none,open_label,non_randomized,False,False,False,2.0,device,['EyeControl device'],False,True,False,na,False,True,False,False,early,,18.0,65.0,,,False,False,False,False,False,True,safety,False,False,False,False,False,False,False,False,False,1,1.0,13,False,True,6,5,2,0,15,Completed,,,Unassigned, , , , ,,,,,,0
+632369,Utilization of Pulmonary Clearance Devices in Amyotrophic Lateral Sclerosis,not_specified,parallel,2.0,active_comparator,open_label,randomized,False,False,False,26.0,device,"['mechanical High Frequency Chest Compression (HFCC) device', 'Cough Assist device']",False,True,False,na,False,True,False,True,any,,18.0,,,75.0,False,False,False,False,False,False,functional,False,False,False,True,False,False,False,False,False,2,0.0,9,False,False,4,7,2,10,20,Completed,,,Academic, ," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+632319,"Tolerability, Safety and Efficacy of Sigh During Non-invasive Mechanical Ventilation in Patients With Motor Neuron Disease- A Pilot Study",pilot,parallel,2.0,active_comparator,not_specified,not_specified,False,False,False,8.0,device,"['Standard NIMV protocol with sigh breaths', 'Standard NIMV protocol without sigh breaths']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,True,True,False,biomarker,False,False,False,True,False,True,True,False,True,1,5.0,19,False,False,3,3,2,15,10,Closed,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+632188,Measure of the Strength of the Tongue in Patients With Amyotrophic Lateral Sclerosis and Relation With Swallowing Disorders,not_specified,parallel,3.0,none,not_specified,not_specified,False,False,False,,other,['dynamic palatography device for measuring tongue strength'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,True,False,False,False,True,biomarker,False,False,False,False,True,False,True,False,False,2,0.0,18,False,False,3,7,3,35,0,Planned,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+629717,The Importance of Positive Expiratory Pressure Associated with the In-exsufflator in Patients with Amyotrophic Lateral Sclerosis on the Effectiveness of Therapy,not_specified,parallel,2.0,none,open_label,not_specified,False,False,False,,device,"['MI-E with Positive Expiratory Pressure (PEP) during pause', 'MI-E without PEP during pause']",False,True,False,na,False,False,False,False,any,,18.0,,,,False,True,False,False,False,False,functional,False,False,False,True,False,False,False,False,True,1,3.0,21,False,False,8,0,2,0,0,Open,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+623968,A Pilot Study of Repetitive Transcranial Magnetic Stimulation for Improvement of Depression in Amyotrophic Lateral Sclerosis,pilot,parallel,2.0,sham,double_blind,randomized,False,False,False,2.0,device,"['active repetitive transcranial magnetic stimulation', 'sham repetitive transcranial magnetic stimulation']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,True,qol,True,False,False,False,False,True,False,False,True,3,3.0,16,False,False,3,3,2,10,0,Terminated,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Eastern Europe; Europe,1.0,1.0,0
+623955,A Pilot Study of Repetitive Transcranial Magnetic Stimulation for Improvement of Apathy in Amyotrophic Lateral Sclerosis,pilot,parallel,2.0,sham,double_blind,randomized,False,False,False,2.0,device,"['Active rTMS', 'Sham rTMS']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,True,qol,True,False,False,False,False,True,False,False,True,3,3.0,16,False,False,3,3,2,10,0,Terminated,,,Unassigned, ,Not applicable, ,Antidepressant; Antipsychotic,,,Eastern Europe; Europe,1.0,1.0,0
+623668,Continuous Measurement of Activity in Patients with Muscle Pathology and in Control Subjects,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['Actimyo'],False,True,False,na,False,True,False,False,any,,18.0,,,,False,True,True,False,False,False,functional,True,False,False,False,False,False,False,False,False,4,1.0,13,False,False,4,5,1,10,10,Open,,,"Unassigned
+Unassigned
+Miscellaneous"," 
+ 
+France", , , ,,,Europe; Western Europe,1.0,1.0,0
+623103,Impact of Early Non-invasive Ventilation in Amyotrophic Lateral Sclerosis Patients: a Randomized Controlled Trial,not_specified,parallel,2.0,active_comparator,open_label,randomized,True,False,False,156.0,device,['non invasive ventilation with home pressure ventilator model Vivo 40'],False,True,False,na,False,True,False,False,early,,,,,75.0,False,False,False,False,True,False,survival,True,False,True,True,False,True,False,False,True,1,4.0,14,False,False,4,7,2,10,35,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Europe; Western Europe,1.0,1.0,0
+622905,Neurodevice Phase I: Wireless Implantable Neurodevice Microsystem for Neuroprosthesis and Neuroscience,1,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['Wireless Implantable Neurodevice Microsystem'],False,True,False,na,True,False,False,False,any,,21.0,,,,False,False,False,False,False,True,safety,False,False,False,False,False,False,False,False,False,1,4.0,11,False,False,4,14,1,10,15,Closed,,,"Unassigned
+Unassigned
+Unassigned
+Unassigned
+Unassigned"," 
+ 
+ 
+ 
+ ", , , ,,,Asia,1.0,1.0,0
+620603,Xavier Electromyographic Wheelchair Control for Limited Mobility Patients,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,,device,['Xavier electromyography hands-free wheelchair control system'],False,True,False,na,False,False,False,False,any,,18.0,89.0,,,False,True,False,True,False,False,functional,False,False,False,False,False,False,False,False,True,2,1.0,8,False,False,7,6,1,10,10,Completed,,,"Academic
+Academic"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+620486,Neuromuscular Magnetic Stimulation Counteracts Muscle Decline in ALS Patients,not_specified,parallel,2.0,sham,not_specified,not_specified,False,False,False,2.0,device,"['right-real NMMS', 'sham NMMS', 'left-real NMMS']",False,True,False,na,False,False,False,False,early,,,,,,False,False,False,False,False,True,functional,False,False,False,False,True,False,True,False,False,1,3.0,9,False,True,3,4,2,15,15,Completed,,,Unassigned, , , , ,,,,,,0
+619347,A Pilot Study of the Utility of 3D Printed Masks for ALS Subjects,pilot,single_arm,1.0,none,open_label,non_randomized,False,True,False,4.0,device,['Custom Mask Interface'],False,True,False,na,False,True,False,False,any,,18.0,,,,False,True,False,False,True,False,functional,True,False,False,True,False,True,False,False,True,3,4.0,13,False,True,9,2,1,10,0,Terminated,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+618826,Pharyngeal Electrical Stimulation in Amyotrophic Lateral Sclerosis: A Pilot Study With 20 Patients,pilot,parallel,2.0,none,open_label,not_specified,False,False,False,13.0,device,"['Pharyngeal Electrical Stimulation (PES)', 'standard therapy (logopedic counselling, advice for nutrition, learning of swallowing techniques)']",False,True,False,na,False,False,False,True,moderate,,18.0,,4.0,,False,True,False,False,False,False,functional,True,False,False,False,False,True,False,False,True,1,5.0,13,False,False,4,5,2,0,0,Completed,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+638741,Efficacy of Transcranial Static Magnetic Field Stimulation (tSMS) and Potential Theranostic Biomarkers in Amyotrophic Lateral Sclerosis (ALS).,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['Transcranial Static Magnetic Field Stimulation (tSMS)'],False,True,False,na,False,True,False,False,early,24.0,18.0,,30.0,75.0,False,False,True,False,False,True,biomarker,True,True,False,False,False,False,True,False,False,1,3.0,17,False,True,7,9,1,15,45,Open,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+638729,A Prospective Clinical Trial to Evaluate the Safety and Efficacy of Implantable Wireless Recording System (WRS) for General Control of External Devices in Paralyzed/Amputee Patients,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,30.0,device,['Implantation of the WRS64'],False,True,False,na,True,False,False,False,any,,18.0,80.0,,,False,False,False,True,False,True,safety,False,False,False,False,False,False,False,False,False,1,5.0,25,False,True,5,12,1,10,25,Open,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Asia,1.0,1.0,0
+638673,"Individualized Functional Imaging-Guided Repetitive Transcranial Magnetic Stimulation (rTMS) for Treating Postural Gait Disorders in Patients with Amyotrophic Lateral Sclerosis (ALS): a Randomized, Crossover, Controlled, Double-Blind Clinical Study",not_specified,crossover,2.0,sham,double_blind,randomized,False,False,False,8.0,device,"['Transcranial magnetic stimulation (TMS)', 'Sham stimulation']",False,True,False,na,False,False,False,False,any,,18.0,80.0,,60.0,False,False,True,False,False,True,functional,True,False,False,False,False,False,False,False,False,1,4.0,27,False,True,8,11,2,10,10,Planned,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,,,,0
+638663,Cognixion ALS BCI Longitudinal Study,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,12.0,device,"['Cognixion Axon-R augmented reality brain computer interface', 'associated communication software']",False,True,False,na,False,False,False,False,advanced,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,2,1.0,5,False,True,0,0,1,10,0,Open,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+635769,Quantifying Fatigue of the Respiratory and Swallowing Musculature in Patients With Amyotrophic Lateral Sclerosis,not_specified,crossover,2.0,sham,not_specified,randomized,False,False,False,2.0,device,"['expiratory muscle strength training (EMST) with device set to 50% resistance', 'expiratory muscle strength training (EMST) with device set to 0% resistance']",False,True,False,na,False,False,False,False,any,,,,,65.0,False,False,False,False,False,False,functional,False,False,False,True,False,False,False,False,False,3,2.0,14,False,False,11,9,2,10,0,Terminated,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+618745,A P300 Brain Computer Interface Keyboard to Control Assistive Technology for People With Amyotrophic Lateral Sclerosis,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['P300 Brain Computer Interface'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,1,0.0,16,False,False,6,5,1,0,0,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+617889,Noninvasive Cervical Electrical Stimulation for ALS: Mechanistic and Safety Study,not_specified,parallel,2.0,active_comparator,not_specified,not_specified,False,False,False,,device,['cervical electrical stimulation (CES)'],False,True,False,na,False,False,False,False,any,,21.0,75.0,,,False,False,False,False,False,True,biomarker,False,False,False,False,True,False,True,False,False,2,0.0,10,False,True,20,37,2,35,0,Completed,,,Government, ," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+617475,"Effects of Early Intervention With Nocturnal Non-invasive Ventilation in Patients With Amyotrophic Lateral Sclerosis: A Randomized, Controlled Trial",not_specified,parallel,2.0,none,not_specified,randomized,False,False,False,156.0,device,['nocturnal non-invasive ventilation'],False,True,False,na,False,True,False,False,early,,,,,40.0,False,False,False,False,True,False,survival,False,False,True,True,False,True,True,False,True,1,3.0,18,False,False,5,7,2,15,15,Completed,,,"Academic
+Unassigned"," 
+ ", , , ,,,Asia,1.0,1.0,0
+617111,BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['BrainGate Neural Interface System'],False,True,False,na,True,False,False,False,any,,,,,,False,False,False,False,False,False,safety,False,False,False,False,False,False,False,False,False,1,1.0,13,False,False,4,4,1,0,15,Open,,,"Unassigned
+Unassigned
+Unassigned
+Unassigned"," 
+ 
+ 
+ ", , , ,,,Americas; North America,1.0,5.0,0
+616483,Rehabilitative Trial With Transcranial Direct Current Stimulation (tDCS) in Amyotrophic Lateral Sclerosis,2,parallel,2.0,sham,double_blind,randomized,False,False,False,6.0,device,"['anodal bilateral motor cortex tDCS', 'cathodal spinal tDCS', 'sham bilateral motor cortex tDCS', 'sham spinal tDCS']",False,True,False,na,False,False,False,False,early,24.0,,,2.0,,False,False,True,False,False,True,functional,True,True,False,False,True,False,False,False,False,1,2.0,12,False,False,8,9,2,0,25,Completed,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+616213,Evaluation of the Effect of Respiratory Physiotherapy by Mechanical In-exsufflator on Respiratory Function in Patients with Amyotrophic Lateral Sclerosis: a Pilot Study,pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['Mechanical In-Exsufflator treatment'],False,True,False,na,False,True,False,False,any,,,,,,False,True,False,True,False,False,functional,False,False,False,True,False,False,False,False,False,1,0.0,22,False,False,6,10,1,0,10,Open,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+615536,Remote Pulmonary Function Testing in Amyotrophic Lateral Sclerosis (Pilot),pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,,device,"['remote pulmonary function testing (rPFT)', 'standard pulmonary function testing (PFT)']",False,True,False,na,False,True,False,False,any,36.0,18.0,,,50.0,False,False,False,True,False,False,functional,False,False,False,True,False,False,False,False,True,4,2.0,9,False,False,25,12,1,20,10,Completed,,,Academic, ," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+614895,Technical Evaluation and Usability Analysis of a Novel Ear-worn Assistive Device,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,26.0,device,['Earswitch device'],False,True,False,na,False,True,False,False,any,,,,,,False,False,False,False,False,False,biomarker,False,False,False,False,False,False,True,False,True,1,1.0,11,False,False,5,2,1,15,0,Planned,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ ", , , ,,,,,,0
+614365,Effect of Noninvasive Positive Pressure Ventilation on Pulmonary Function Testing in Amyotrophic Lateral Sclerosis,not_specified,parallel,2.0,active_comparator,not_specified,not_specified,False,False,False,,device,"['high-level noninvasive ventilation', 'low-level noninvasive positive pressure ventilation']",False,True,False,na,False,False,False,False,any,,18.0,80.0,,50.0,False,False,False,False,True,False,functional,False,False,False,True,False,False,False,False,True,3,0.0,14,False,False,3,5,2,10,0,Terminated,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+628149,Stentrode With Thought-controlled Digital Switch: An Early Feasibility Study of the Safety of an Endovascular Motor Neuroprosthesis in Participants With Severe Upper Limb Impairment.,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['Implantation of motor neuroprosthesis medical device'],False,True,False,na,True,False,False,False,any,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,1,0.0,24,False,False,6,9,1,0,25,Terminated,,,Unassigned, , , , ,,,Australia/Oceania,1.0,3.0,0
+627979,"Validation of the ""Exspiron©"" in Patients With Amyotrophic Lateral Sclerosis; Non-invasive Monitoring of Respiratory Volume.",not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['ExSpiron©'],False,True,False,na,False,False,False,False,advanced,,19.0,84.0,,,False,False,False,False,True,False,biomarker,False,False,False,True,False,True,False,False,True,1,5.0,15,False,False,7,8,1,0,0,Planned,,,Unassigned, , , , ,,,,,,0
+627668,"Visual Interface System for Improved Navigation and Accessibility Through EEG, Allowing for an EEG-driven Mobility Platform Offering Wheelchair-enabled Engagement and Rehabilitation (EMPOWER): An Early Feasibility Study (EFS) of Safety and Efficacy in Subjects With Severe Quadriplegia",feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['non-invasive EEG headband device'],False,True,False,na,False,False,False,False,any,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,1,0.0,36,False,True,6,5,1,0,10,Planned,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+627155,Effectiveness of Expiratory Muscle Strength Training for Improving Communication in ALS,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,6.0,device,['Expiratory Muscle Strength Training (EMST 150) device'],False,True,False,na,False,True,False,False,early,,,,,,False,False,False,True,False,False,functional,False,False,False,True,True,False,False,False,False,1,3.0,11,False,True,5,5,1,0,25,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+626340,Noninvasive Assessment of Neuromuscular Disease Using Electrical Impedance,not_specified,parallel,3.0,none,not_specified,not_specified,False,False,False,39.0,device,['Electrical Impedance Myography (EIM)'],False,True,False,na,False,False,False,False,early,36.0,,,,60.0,False,False,False,False,False,False,biomarker,True,False,True,True,False,False,True,False,False,1,2.0,8,False,False,7,29,3,35,15,Completed,,,Unassigned, , , , ,,,Americas; North America,1.0,6.0,0
+625601,Technical Evaluation and Usability Analysis of a Novel Ear-worn Assistive Device - Phase B,feasibility,parallel,2.0,none,open_label,non_randomized,True,False,False,4.0,device,['Earswitch'],False,True,False,na,False,True,False,False,moderate,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,True,1,2.0,14,False,False,0,0,2,10,0,Planned,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ ", , , ,,,,,,0
+624634,Noninvasive Assessment of Neuromuscular Disease Using Electrical Impedance Myography,not_specified,parallel,2.0,none,not_specified,non_randomized,False,False,False,,device,"['Electrical Impedance Myography (EIM) device', 'ALSFRS-R administration', 'Subcutaneous fat measurement using skinfold calipers']",False,True,False,na,False,False,False,False,any,60.0,,,,50.0,False,False,False,False,False,True,biomarker,True,False,False,False,False,False,True,False,False,1,0.0,9,False,False,1,4,2,15,0,Completed,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+624040,Initiation of Long-term Home Non-invasive Ventilation in Amyotrophic Lateral Sclerosis (ALS) Using the iVAPS Mode During a Daytime Trial,not_specified,parallel,2.0,active_comparator,not_specified,randomized,False,False,False,52.0,device,"['Intelligent Volume-Assured Pressure Support (IVAPS) mode', 'Bilevel non-invasive ventilation in spontaneous/timed (BIST) mode']",False,True,False,na,False,True,False,False,any,,,,,,False,False,False,False,True,False,functional,False,False,False,True,False,False,False,False,True,1,3.0,19,False,True,3,2,2,0,0,Completed,,,"Unassigned
+Industry, diagnostics or device"," 
+United States", , , ,,,Americas; North America,1.0,1.0,0
+614300,Efficacy of Different Interaction Devices Using Virtual Task in Amyotrophic Lateral Sclerosis,not_specified,crossover,6.0,active_comparator,not_specified,randomized,False,False,False,12.0,device,"['Kinect®', 'Leap Motion Controller®', 'touchscreen']",False,True,False,na,False,False,False,False,any,,44.0,74.0,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,1,0.0,12,False,False,2,3,6,10,0,Completed,,,Academic, ," 
+ 
+ 
+ 
+ 
+ "," 
+ 
+ 
+ 
+ 
+ "," 
+ 
+ 
+ 
+ 
+ ",,,Americas; South America,1.0,1.0,0
+614129,NeuroCognitive Communicator Exploratory Safety Study of an Assistive Neuroprosthetic Device for Patients With Severe Upper Motor Disability.,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,26.0,device,['NeuroCognitive Communicator'],False,True,False,na,True,False,False,False,any,,,,,,False,True,False,False,True,False,safety/qol,False,False,False,False,False,True,False,False,True,2,2.0,17,False,False,6,7,1,10,15,Open,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+613239,"Multi-Center, Concurrent-Controlled, On-Label Study of the NeuRx Diaphragm Pacing System (DPS) in Participants With Amyotrophic Lateral Sclerosis (ALS)",not_specified,parallel,2.0,active_comparator,open_label,not_specified,True,False,False,104.0,device,['NeuRx diaphragm pacing system (DPS)'],False,True,False,na,True,False,False,False,any,,21.0,,,50.0,False,True,False,False,True,True,survival,False,False,True,True,True,False,False,False,False,1,6.0,18,False,True,13,2,2,10,15,Terminated,,,Unassigned, , , , ,,,,,,0
+612721,Single Neuron Population Dynamics in Human Speech Motor Cortex for a Speech Prosthesis,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,"['BrainGate Neural Interface System', 'Placement of the BrainGate2 sensor(s) into the speech-related cortex']",False,True,False,na,True,False,False,False,any,,18.0,80.0,,,False,True,False,False,False,False,safety,False,False,False,False,False,False,False,False,False,1,2.0,13,False,False,4,5,1,0,15,Open,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,2.0,0
+611994,Early Treatment of Amyotrophic Lateral Sclerosis With Nutrition and Non-Invasive Positive Pressure Ventilation,not_specified,parallel,3.0,active_comparator,open_label,not_specified,False,False,False,52.0,device,"['Early NIPPV Intervention', 'Standard of Care NIPPV', 'Standard of Care NIPPV and Nutritional Monitoring']",False,True,False,na,False,True,False,False,early,60.0,,,,50.0,False,False,False,True,True,True,survival,False,False,True,True,False,False,True,False,False,1,4.0,13,False,False,11,7,3,25,25,Completed,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,12.0,0
+609701,High-Definition Transcranial Direct Current Stimulation (HD-tDCS) in Amyotrophic Lateral Sclerosis: A Multicenter Randomized Controlled Trial,not_specified,parallel,2.0,sham,double_blind,randomized,True,False,False,26.0,device,"['Active HD-tDCS stimulation', 'Sham HD-tDCS stimulation']",False,True,False,na,False,True,False,False,any,,18.0,80.0,,50.0,False,False,False,False,False,True,biomarker,False,False,False,True,False,False,True,False,False,3,4.0,15,False,True,5,13,2,45,0,Planned,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Americas; South America,2.0,4.0,0
+609266,Investigation on the Cortical Communication (CortiCom) System,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,26.0,device,['surgical implantation of the CortiCom system'],False,True,False,na,True,False,False,False,any,,22.0,70.0,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,1,2.0,7,False,False,11,21,1,10,25,Open,,,"Academic
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+608992,Modulation of the Motor Pathway by Transcranial Pulse Stimulation in People With ALS: a Pilot Randomized Trial,pilot,parallel,2.0,sham,double_blind,randomized,False,False,False,24.0,device,"['Transcranial Pulse Stimulation (TPS)', 'Sham TPS treatment']",False,True,False,na,False,False,False,False,any,,21.0,80.0,,50.0,False,False,False,False,False,False,functional,True,True,False,True,True,False,True,False,False,2,6.0,17,False,True,3,1,2,25,0,Open,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+606157,ALS and Airway Clearance (ALSAC) Is There a Best Therapy for Airway Clearance in Patients With ALS,not_specified,parallel,3.0,active_comparator,open_label,randomized,False,False,False,26.0,device,"['High Frequency Chest Wall Oscillation', 'Mechanical insufflation/exsufflation', 'High Frequency Chest Wall Oscillation and Mechanical insufflation/exsufflation']",False,True,False,na,False,True,False,True,any,,21.0,,,,False,False,False,True,False,False,safety,False,False,False,True,False,False,False,False,True,1,1.0,17,False,True,4,15,3,20,10,Completed,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+605563,Imaging Myelin Injury in Amyotrophic Lateral Sclerosis (ALS),pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,104.0,device,['7 Tesla MRI'],False,True,False,na,False,False,False,False,any,,18.0,80.0,,60.0,False,False,False,False,False,True,biomarker,True,True,False,True,False,False,True,False,False,1,1.0,8,False,True,3,6,1,15,0,Terminated,,,Academic, , , , ,,,Americas; North America,1.0,1.0,0
+605404,"Multi-Center, Randomized Controlled Study of the NeuRx® Diaphragm Pacing System™ (DPS)In Participants With Amyotrophic Lateral Sclerosis (ALS)",not_specified,parallel,2.0,active_comparator,not_specified,randomized,True,False,False,78.0,device,"['NeuRx® Diaphragm Pacing System™ (DPS)', 'Standard of Care']",False,True,False,na,True,False,False,False,any,,21.0,,,50.0,False,False,True,False,False,True,survival,False,False,True,False,False,True,False,False,False,1,1.0,17,False,True,12,9,2,10,25,Completed,,,"Unassigned
+Unassigned
+Not for Profit Funding Entity
+Unassigned"," 
+ 
+ 
+ ", , , ,,,Americas; North America,1.0,25.0,0
+604684,Communication by Brain - Computer Interface in Amyotrophic Lateral Sclerosis:Feasibility Study,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['brain-computer interface'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,True,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,2,0.0,11,False,False,5,6,1,10,0,Open,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+604655,Safety and Feasibility of Primary Motor Cortex Blood-Brain Barrier Opening Using Transcranial MR-Guided Focused Ultrasound With Intravenous Ultrasound Contrast Agent in Patients With Amyotrophic Lateral Sclerosis,not_specified,parallel,2.0,none,open_label,not_specified,False,False,False,,device,"['MRgFUS', 'intravenous ultrasound contrast agent']",False,True,False,IV,False,False,False,False,any,,18.0,,,50.0,False,False,True,False,False,True,safety,False,False,False,True,True,False,True,False,False,1,1.0,26,False,True,7,38,2,25,10,Closed,,,"Industry, diagnostics or device",Israel, , , ,,,Americas; North America,1.0,1.0,0
+604495,Efficiency of Spatially Distributed Sequential Stimulation (Sdss) for Functional Electrical Stimulation (FES) of Upper Motor Neuron Syndrome (UMR) Patients,not_specified,parallel,2.0,active_comparator,not_specified,randomized,False,False,False,,device,"['Spatially Distributed Sequential Functional Electrical Stimulation', 'Standard Electrical Stimulation During Functional Electrical Stimulation']",False,True,False,na,False,False,False,False,any,,19.0,,,,False,False,False,False,False,False,functional,False,False,False,False,True,False,False,False,False,1,1.0,19,False,True,9,2,2,0,0,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+601498,Exploring the Use of Virtual Reality Applications in Patients With a Diagnosis of Motor Neurone Disease,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,behavioral,['Virtual Reality applications'],False,True,False,na,False,True,False,False,any,,,,,,False,True,False,True,False,False,qol,False,False,False,False,False,True,False,False,True,2,4.0,16,False,False,5,4,1,10,10,Completed,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+601471,Monitoring and Promoting Effectiveness and Adherence to Non-invasive Ventilation in Motor Neurone Disease Using EncoreAnywhere Telemonitoring.,pilot,parallel,2.0,active_comparator,open_label,randomized,False,False,False,52.0,device,"['Philips EncoreAnywhere Telemonitoring', 'non-invasive ventilation (NIV)']",False,True,False,na,False,True,False,False,any,,,,,,False,False,False,False,True,False,functional,False,False,False,True,False,False,False,False,True,2,2.0,16,False,False,4,2,2,10,0,Completed,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+600490,Evaluation of the Safety and Efficacy of the Atalante Exoskeleton in the Rehabilitation of Patients With Amyotrophic Lateral Sclerosis,not_specified,single_arm,1.0,none,open_label,non_randomized,True,False,False,12.0,device,['Usual care and gait training with the Atalante exoskeleton'],False,True,False,na,False,False,False,False,moderate,,,,3.0,,False,False,False,False,False,True,safety,True,True,False,True,True,False,False,False,False,1,5.0,19,False,False,21,7,1,10,0,Open,,,"Unassigned
+Unassigned
+Unassigned
+Unassigned
+Unassigned
+Unassigned"," 
+ 
+ 
+ 
+ 
+ ", , , ,,,Europe; Western Europe,1.0,1.0,0
+600277,HDE Post-Approval Study (PAS) of NeuRx DPS for ALS,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,104.0,device,['NeuRx Diaphragm Pacing System (DPS)'],False,True,False,na,True,True,False,False,any,,21.0,,,50.0,False,False,False,False,True,True,safety,False,False,True,False,False,False,False,False,False,1,1.0,9,False,True,12,6,1,0,15,Completed,,,Unassigned, , , , ,,,Americas; North America,1.0,11.0,0
+600031,Can Diaphragm Pacing Delay Non Invasive Ventilation in Amyotrophic Lateral Sclerosis ? a Randomized Controlled Study,not_specified,parallel,2.0,sham,not_specified,randomized,True,False,False,104.0,device,"['effective phrenic nerve stimulation NeurX™ (Synapse Biomedical)', 'sham phrenic nerve stimulation']",False,True,False,na,True,False,False,False,early,,,,,60.0,False,False,False,False,False,False,survival,False,False,True,False,False,True,False,False,True,1,3.0,16,False,False,3,10,2,10,30,Terminated,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ "," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+598989,Mechanical Insufflation in the Philadelphia Amyotrophic Lateral Sclerosis Cohort (MI-PALS) Study,not_specified,single_arm,1.0,active_comparator,open_label,non_randomized,False,False,False,26.0,device,['Mechanical insufflation using the BiWaze Cough system'],False,True,False,na,False,True,False,False,early,,18.0,,,,False,False,False,True,False,False,functional,False,False,False,True,False,False,False,False,False,1,3.0,11,False,True,6,3,1,0,25,Open,,,Academic, , , , ,,,Americas; North America,1.0,1.0,0
+598459,Understanding and Restoring Speech Production Using an Intracortical Brain-computer Interface,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,"['BrainGate Neural Interface System', 'Placement of the BrainGate2 sensor(s) into the speech-related cortex']",False,True,False,na,True,False,False,False,any,,18.0,80.0,,,False,False,False,False,False,False,safety,False,False,False,False,False,False,False,False,False,1,2.0,10,False,False,6,5,1,0,15,Open,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+597077,Alleviating Persistent Dyspnea in Amyotrophic Lateral Sclerosis Patients Treated With Non-Invasive Ventilation Through Immersive Virtual Reality,not_specified,parallel,2.0,active_comparator,not_specified,not_specified,False,False,False,,behavioral,"['immersive virtual reality (IVR)', 'music therapy']",False,True,False,na,False,False,False,False,advanced,,18.0,,,,False,False,False,False,True,False,functional,False,False,False,True,False,False,False,False,True,1,3.0,16,False,False,8,8,2,0,0,Open,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+597076,Diaphragmatic Pacer Placement: Anesthetic Management (DP),not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,2.0,device,['Diaphragmatic Pacer'],False,True,False,na,True,False,False,False,any,,,,,,False,False,False,False,False,False,safety,False,False,False,True,False,True,False,False,False,1,1.0,6,False,True,1,1,1,0,15,Completed,,,Unassigned, , , , ,,,,,,0
+596393,A Biomarker-Directed Neuromodulation Trial Using Quantitative and Repetitive Transcranial Magnetic Stimulation in Amyotrophic Lateral Sclerosis (The QuARTS-ALS Trial),pilot,single_arm,1.0,none,open_label,non_randomized,False,True,False,24.0,device,['accelerated continuous theta burst rTMS'],False,True,False,na,False,False,False,True,any,,18.0,,,,False,True,True,False,True,True,safety,True,False,False,False,False,False,True,False,False,1,3.0,18,False,True,10,15,1,25,10,Open,,,Unassigned, ,Not applicable, ,Antidepressant; Antipsychotic,,,Americas; North America,1.0,1.0,0
+595827,Individualizing Home Use of an Electroencephalographic or EEG-based Brain-computer Interface (BCI) Using Telemedicine,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,100.0,device,['Brain-Computer Interface (BCI)'],False,True,False,na,False,True,False,False,any,,,,,,False,False,False,True,False,False,functional,False,False,False,False,False,False,False,False,False,1,0.0,13,False,True,1,1,1,0,10,Open,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+594730,"A Randomized Crossover Study of Standard, Noninvasive Positive Pressure Ventilation (NIPPV) and Low Expiratory Pressure NIPPV in Amyotrophic Lateral Sclerosis (ALS) Patients",not_specified,crossover,2.0,active_comparator,not_specified,randomized,False,False,False,12.0,device,"['Bi-level, standard, NIPPV', 'IPAP-only, NIPPV']",False,True,False,na,False,True,False,False,any,,19.0,,,50.0,False,False,False,False,True,False,functional,False,False,False,True,False,True,False,False,True,1,3.0,22,False,True,5,3,2,0,0,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+594617,"Cortico-Spinal tDCS as Rehabilitative Intervention in Amyotrophic Lateral: a Randomized, Double-blind, Sham-controlled Trial Followed by an Open-label Phase",2,parallel,2.0,sham,double_blind,randomized,False,True,False,24.0,device,"['anodal bilateral motor cortex tDCS', 'cathodal spinal tDCS', 'sham bilateral motor cortex tDCS', 'sham spinal tDCS', 'anodal cerebellar tDCS', 'cathodal spinal tDCS (open-label phase)']",False,True,False,na,False,False,False,False,early,24.0,,,2.0,,False,False,True,False,False,True,functional,True,False,False,False,True,False,True,False,False,1,2.0,18,False,False,8,9,2,15,25,Completed,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+594335,An In-home Study of Brain Computer Interfaces,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,78.0,other,['Brain Computer Interface In-Home Use'],False,True,False,na,False,True,False,False,any,,18.0,,,,False,True,False,True,False,False,functional,False,False,False,False,False,False,False,False,False,1,3.0,7,False,False,10,4,1,0,10,Completed,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+592709,Evaluation of Usability and Human Factors in the Novus System,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,12.0,device,['Novus system'],False,True,False,na,False,True,False,False,any,,18.0,80.0,,,False,False,False,False,False,True,qol,False,False,False,False,False,True,False,False,True,2,2.0,10,False,False,10,12,1,20,0,Planned,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ ", , , ,,,Western Asia/Middle East,1.0,1.0,0
+591393,Potential Role for Nocturnal PtcCO2 Monitoring in the Close Follow up of ALS Patients.,not_specified,single_arm,1.0,none,not_specified,non_randomized,False,False,False,26.0,device,['PtcCO2 monitoring'],False,True,False,na,False,True,False,False,any,,,,,70.0,False,True,False,False,False,False,biomarker,False,False,False,True,False,False,True,False,False,1,1.0,14,False,True,4,3,1,15,0,Completed,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,2.0,0
+591222,P300 Brain Computer Interface Keyboard to Operate Assistive Technology,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['Brain Computer Interface Keyboard'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,1,0.0,9,False,False,3,5,1,0,0,Completed,,,"Unassigned
+Unassigned
+Unassigned"," 
+ 
+ ", , , ,,,Americas; North America,1.0,2.0,0
+590960,"Evaluation of a Mechanical Insufflation-exsufflation Device During Acute Respiratory Failure in Patients With Neuromuscular Disorders: a Prospective, Randomized, Controlled, Multicenter Study",not_specified,parallel,2.0,active_comparator,not_specified,randomized,True,False,False,,device,"['mechanical insufflation-exsufflation (MI-E)', 'standard respiratory physiotherapy']",False,True,False,na,False,False,False,False,any,,4.0,,,,False,False,False,False,True,False,safety,False,False,False,True,False,False,False,False,False,1,6.0,21,False,False,4,13,2,20,0,Terminated,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+590258,Cooperative Studies Program (CSP) #567 - A Clinical Demonstration of EEG Brain-computer Interface for ALS Patients,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,78.0,device,['BCI System'],False,True,False,na,False,True,False,False,any,,,,,,False,False,False,True,False,False,functional,False,False,False,False,False,True,False,False,True,3,2.0,16,False,True,1,3,1,10,10,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,5.0,0
+588760,A Pilot Study to Assess Transmembrane Electromyography (TM-EMG) for the Assessment of Neuromuscular Function in the Oropharynx,pilot,single_arm,1.0,none,double_blind,non_randomized,False,False,False,1.0,device,"['TM-EMG sensor', 'FDA-approved very fine concentric needle electrode (Ambu Neuroline 25 mm x 30G)']",False,True,False,na,False,False,False,False,any,,18.0,70.0,,,False,True,False,False,False,False,biomarker,False,False,False,False,True,False,True,False,False,1,0.0,17,False,True,16,5,1,15,0,Completed,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+587883,Pilot Placebo-Controlled Trial of Early Noninvasive Ventilation for ALS,pilot,parallel,2.0,sham,double_blind,randomized,False,False,False,,device,['noninvasive positive pressure ventilation'],False,True,False,na,False,True,False,False,early,,19.0,,,50.0,False,False,False,False,True,True,functional,True,False,False,True,False,True,False,False,True,1,4.0,9,False,True,3,7,2,0,15,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+587728,Role of Non-invasive Ventilation in Amyotrophic Lateral Sclerosis: Volume Versus Pressure Mode,not_specified,parallel,2.0,active_comparator,not_specified,randomized,True,False,False,52.0,device,"['Volume assist non-invasive ventilation', 'Pressure Assist mode']",False,True,False,na,False,True,False,False,advanced,,,,,50.0,False,True,False,False,True,False,quality_of_life,False,False,True,True,False,True,False,False,True,5,3.0,12,False,False,5,3,2,20,0,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,2.0,0
+587268,Restore Motor Function Through Robotic Arm Exoskeleton and Brain Computer Interface,not_specified,not_specified,,none,open_label,not_specified,False,False,False,26.0,device,"['robotic arm exoskeleton', 'brain computer interface']",False,True,False,na,False,True,False,False,any,,,,,,False,False,False,False,False,True,functional,False,False,False,False,True,False,False,False,False,1,2.0,11,False,False,2,4,1,0,0,Open,,,"Unassigned
+Unassigned
+Academic
+Unassigned
+Unassigned"," 
+ 
+ 
+ 
+ ", , , ,,,Europe; Western Europe,1.0,1.0,0
+587142,Paired Stimulation to Increase Cortical Transmission to Hand Muscles: Pilot Study,pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,,device,"['Transcranial Magnetic Stimulation', 'Cervical Transcutaneous Stimulation', 'Median Nerve Stimulation']",False,True,False,na,False,False,False,False,any,,21.0,65.0,,,False,False,False,False,False,False,functional,False,False,False,False,True,False,True,False,False,3,4.0,11,False,False,6,16,1,35,0,Completed,,,Unassigned, ," 
+ 
+ "," 
+ 
+ "," 
+ 
+ ",,,Americas; North America,1.0,1.0,0
+587011,Assessment of the Effects of Sheffield Support Snood in MND Patients,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,,other,['Snood'],False,True,False,na,False,True,False,False,any,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,True,3,0.0,11,False,True,4,2,1,10,0,Completed,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+586793,Enhancement and Optimization of a Mobile iBCI for Veterans With Paralysis,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['enhanced mobile brain-computer interface (iBCI)'],False,True,False,na,False,True,False,False,any,,,,,,False,True,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,1,0.0,11,False,False,2,1,1,0,0,Planned,,,Government, , , , ,,,Americas; North America,1.0,1.0,0
+586708,An Exploratory Study to Investigate the Use of Biotelemetry to Identify Markers of Disease Progression in Subjects With Amyotrophic Lateral Sclerosis,pilot/feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,48.0,device,"['accelerometer', 'electrode', 'Faros sensor', 'LifeInsight Hub']",False,True,False,na,False,True,False,False,any,18.0,18.0,80.0,,,False,True,False,False,True,False,biomarker,True,True,False,True,False,False,True,False,False,1,3.0,21,False,False,7,8,1,15,20,Completed,,,"Industry, Top 20 Pharma",United Kingdom," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,2.0,0
+586370,Multi-Center Pivotal Study of Motor-Point Stimulation for Conditioning the Diaphragm of Patients With Amyotrophic Lateral Sclerosis (ALS),not_specified,not_specified,,none,not_specified,not_specified,True,False,False,,device,['Motor-Point Stimulation with laparoscopically placed electrodes'],False,True,False,na,True,False,False,False,any,,18.0,,,50.0,False,False,False,False,False,True,functional,False,False,False,True,False,False,False,False,False,1,1.0,17,False,True,8,7,1,10,15,Closed,,,"Unassigned
+Academic
+Unassigned
+Unassigned"," 
+ 
+ 
+ ", , , ,,,Americas; Europe; North America; Western Europe,2.0,8.0,0
+586033,Noninvasive Ventilation in ALS Patients With Mild Respiratory Involvement,not_specified,parallel,,none,open_label,non_randomized,False,False,False,26.0,device,"['non-invasive ventilation', 'BiPAP']",False,True,False,na,False,True,False,False,early,,18.0,,,60.0,False,False,False,False,True,False,functional,False,False,False,True,False,True,False,False,True,1,2.0,9,False,True,5,5,1,0,15,Completed,,,"Academic
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+585213,A Pilot Study to Evaluate the Use of the MN4000 for Treatment of Cystic Fibrosis (CF) and Motor Neuron Disease (MND) Patients in the Home Setting,pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,13.0,device,"['MN4000', 'Metaneb']",False,True,False,na,False,True,False,False,any,,18.0,,,,False,False,False,True,False,False,qol,True,False,False,False,False,True,False,False,True,1,2.0,26,False,True,3,7,1,0,10,Completed,,,"Industry, all other pharma",United States, , , ,,,Americas; North America,1.0,1.0,0
+580173,Controlling Amyotrophic Lateral Sclerosis Motor Neuron Excitability Study,feasibility,single_arm,1.0,none,open_label,non_randomized,True,True,False,28.0,device,['MyoRegulator® device treatment'],False,True,False,na,False,False,False,False,any,24.0,18.0,80.0,,50.0,False,False,False,False,False,True,safety,True,False,False,True,False,False,False,False,False,2,2.0,8,False,False,12,16,1,30,0,Open,,,"Unassigned
+Academic"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+579148,UAE-PRIME: A Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for the Control of External Devices,feasibility,single_arm,1.0,none,open_label,non_randomized,False,True,False,156.0,device,"['Neuralink N1 Implant', 'R1 Robot']",False,True,False,na,True,False,False,False,advanced,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,2,4.0,17,False,True,7,10,1,10,25,Open,,,"Unassigned
+Unassigned"," 
+ "," 
+ "," 
+ "," 
+ ",,,Western Asia/Middle East,1.0,1.0,0
+577082,Holter of Movement in Patients With Amyotrophic Lateral Sclerosis.,not_specified,single_arm,1.0,none,open_label,non_randomized,True,False,False,52.0,device,['Actimyo'],False,True,False,na,False,True,False,False,any,,18.0,,,,False,True,True,False,False,False,functional,False,False,False,False,False,False,False,False,False,4,1.0,9,False,False,4,5,1,20,10,Open,,,"Unassigned
+Miscellaneous"," 
+France", , , ,,,Africa; Europe; Western Europe,2.0,3.0,0
+583831,A Pilot Study Assessing a New Eye-writing Device Allowing Cursive Writing With Smooth Pursuit Eye Movements in Subjects With ALS,pilot,single_arm,1.0,none,open_label,non_randomized,False,False,False,3.0,device,['Eye On Line (EOL) training program'],False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,1,1.0,20,False,True,0,0,1,0,0,Completed,,,"Unassigned
+Unassigned"," 
+ ", , , ,,,Europe; Western Europe,1.0,1.0,0
+583586,Evaluation of the Early Use of the Pressure Relaxer in the Respiratory Impairment of Patients With Amyotrophic Lateral Sclerosis: Multicenter Randomized Controlled Study.,not_specified,parallel,2.0,active_comparator,open_label,randomized,True,False,False,104.0,device,"['standard care associated with daily and early use of intermittent positive pressure breathing (IPPB)', 'standard care alone']",False,True,False,na,False,False,False,True,early,,18.0,,,,False,True,False,False,False,True,functional,False,False,False,True,False,False,False,False,False,1,0.0,23,False,False,7,14,2,20,15,Planned,,,Unassigned, , , , ,,,,,,0
+583470,An Assistive Powered Wheelchair: Stage 2 Trial - Powered Wheelchair User Evaluation of an Obstacle Alerting System. A Non-interventional Study,not_specified,not_specified,,none,open_label,non_randomized,False,False,False,,device,['Obstacle Alerting System'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,True,1,0.0,20,False,False,4,1,1,0,0,Completed,,,"Unassigned
+Unassigned
+Unassigned
+Unassigned
+Unassigned"," 
+ 
+ 
+ 
+ ", , , ,,,Europe; Western Europe,1.0,1.0,0
+582267,Clinical Protocol for a Pragmatic Trial on a High-Tech Rehabilitation Pathway for Chronic Adult Neuromuscular Diseases (Fit4MedRob-Chronic MND Project),not_specified,parallel,2.0,active_comparator,not_specified,not_specified,True,False,False,12.0,device/behavioral,"['motor and cognitive exercise using VR device (e.g., VRRS EVO)', 'proprioceptive exercises on a platform (e.g., GEA MASTER or PROKIN Technobody)', 'aerobic exercises on a robotic treadmill (e.g. Walkerview Technobody)', 'usual physiotherapy treatment (passive and active assisted exercises)']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,True,False,False,True,1,2.0,19,False,True,4,1,2,10,0,Open,,,"Unassigned
+Unassigned
+Unassigned
+Unassigned"," 
+ 
+ 
+ ", , , ,,,Europe; Western Europe,1.0,7.0,0
+581048,CONVOY: An Early Feasibility Study of Neural Control of Assistive Devices Via Brain-Computer Interface Technology,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,72.0,device,"['N1 Implant', 'Assistive Robotic Arm (ARA)']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,True,False,False,True,1,3.0,15,False,True,2,4,1,0,0,Open,,,Unassigned, , , , ,,,Americas; North America,1.0,1.0,0
+581014,"Evaluation of the Efficacy of Home-based Transcranial Direct Current Stimulation on Physical Function in Patients With Amyotrophic Lateral Sclerosis: a Randomized, Controlled Clinical Trial",not_specified,parallel,2.0,sham,double_blind,randomized,False,False,False,16.0,device,"['Real tDCS using Soterix Medical 1x1 tES mini-CT', 'Sham tDCS device']",False,True,False,na,False,True,False,False,early,24.0,18.0,,2.0,,False,True,True,True,False,True,functional,True,True,False,False,False,False,True,False,False,1,2.0,24,False,False,8,4,2,15,35,Open,,,Unassigned, ," 
+ "," 
+ "," 
+ ",,,Europe; Western Europe,1.0,1.0,0
+580211,CAN-PRIME: An Early Feasibility Study of a Precise Robotically Implanted Brain-Computer Interface for the Control of External Devices,feasibility,single_arm,1.0,none,open_label,non_randomized,False,True,False,156.0,device,"[""Neuralink's N1 Implant"", 'R1 Robot']",False,True,False,na,True,False,False,False,advanced,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,True,2,6.0,18,False,True,4,11,1,20,25,Open,,,"Unassigned
+Academic"," 
+ "," 
+ "," 
+ "," 
+ ",,,Americas; North America,1.0,1.0,0
+572821,Motor NeuroProsthesis to Restore Motor Control for the COMMAND of Digital Devices: An Early Feasibility Study (EFS) of Safety in Subjects With Severe Quadriparesis,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,52.0,device,['Implantation of the motor neuroprosthesis medical device'],False,True,False,na,True,False,False,False,advanced,,,,,,False,False,False,True,False,False,safety,False,False,False,False,False,False,False,False,False,1,0.0,24,False,True,6,9,1,0,25,Closed,,,Unassigned, , , , ,,,Americas; North America,1.0,3.0,0
+571857,Electrical Impedance Myography: Natural History Studies in Neuromuscular Disorders and Healthy Volunteers,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,,device,"['Electrical Impedance Myography (EIM)', 'ultrasound test', 'nerve test', 'muscle needle test']",False,True,False,na,False,False,False,False,any,,2.0,,,,False,False,False,False,False,False,biomarker,False,False,False,False,True,False,True,False,False,2,2.0,12,False,False,0,0,1,25,0,Open,,,Unassigned, ," 
+ 
+ 
+ "," 
+ 
+ 
+ "," 
+ 
+ 
+ ",,,Americas; North America,1.0,1.0,0
+568229,Myoelectric Devices for Restoration of Independent Arm Function in Children and Adults With Neurological Disease and Injury,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,8.0,device,"['NuroSleeve', 'occupational therapy']",False,True,False,na,False,True,False,False,any,,4.0,,,,False,False,False,True,False,False,functional,False,False,False,False,False,False,False,False,True,1,1.0,17,False,False,12,16,1,10,10,Closed,,,Unassigned, , , , ,,,Americas; North America,1.0,2.0,0
+566889,Electrical Impedance Myography Via the Myolex MScan As an ALS Biomarker,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,32.0,device,['Electrical impedance myography (EIM) via the Myolex MScan'],False,True,False,na,False,True,False,False,any,36.0,18.0,,,50.0,False,True,False,True,False,False,biomarker,True,False,False,True,False,False,True,False,False,1,0.0,11,False,True,7,6,1,15,10,Open,,,"Academic
+Unassigned"," 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+566691,Early Feasibility Study of the MyoRegulator® for Treatment of ALS,feasibility,single_arm,1.0,none,open_label,non_randomized,False,False,False,4.0,device,['MyoRegulator® device'],False,True,False,na,False,False,False,False,any,,18.0,,,,False,False,False,False,False,True,safety,True,True,False,False,False,False,False,False,True,2,2.0,10,False,True,7,12,1,20,0,Completed,,,"Unassigned
+Not for Profit Funding Entity
+Unassigned
+Unassigned"," 
+ 
+ 
+ ", , , ,,,Americas; North America,1.0,1.0,0
+565862,Non-invasive Brain-computer Interfaces for Control of Assistive Devices,not_specified,parallel,4.0,active_comparator,not_specified,not_specified,False,False,False,,device,"['Transcutaneous Electrical Spinal Stimulation (TESS)', 'Brain-computer interface (BCI) training with visual feedback', 'Neuromuscular Electrical Stimulation (NMES)', 'BCI training with visual feedback for difficult motor imagery tasks']",False,True,False,na,False,False,False,False,any,,,,,,False,False,False,False,False,False,functional,False,False,False,False,False,False,False,False,False,2,4.0,8,False,False,12,9,4,20,0,Open,,,Unassigned, ," 
+ 
+ "," 
+ 
+ "," 
+ 
+ ",,,Americas; North America,1.0,1.0,0
+565296,Brain Computer Interface Prototype Development for Assisted Alternative Communication in ALS,not_specified,single_arm,1.0,none,open_label,non_randomized,False,False,False,26.0,device,"['Brain-computer interface prototype', 'EEG-cap with gel based active electrodes', 'Ergonomic headset with dry electrodes']",False,True,False,na,False,True,False,False,advanced,,,,,,False,True,False,True,True,False,functional,False,False,False,False,False,False,False,False,False,3,0.0,11,False,True,0,0,1,10,10,Completed,,,Unassigned, , , , ,,,Europe; Western Europe,1.0,1.0,0
+330861,A Phase I Study of Nasally Administered Foralumab (TZLS-401) in Healthy Volunteers,1,not_specified,,none,open_label,non_randomized,False,False,True,,drug,['Foralumab (TZLS-401) nasal spray'],True,True,False,other,False,True,False,False,any,,,,,,False,False,False,False,False,False,safety,False,False,False,False,False,False,True,False,False,0,0.0,12,False,True,0,0,1,25,0,Completed,"May 26, 2021 [Press release]
+
+Tiziana Life Sci PLC - Significant Immunomodulation effects on Biomarkers
+
+- Tiziana Reports Data Indicating Significant Immunomodulation effects on Immune and Inflammatory Biomarkers with Nasally Administered Foralumab in Healthy Volunteers.
+
+New York/London, 26 May 2021 - Tiziana Life Sciences plc (NASDAQ: TLSA, LSE: TILS) (""Tiziana"" or the ""Company""), a biotechnology company focused on innovative therapeutics for inflammatory diseases and cancers, today provided an update on further analysis of lymphocyte subsets from blood samples from a Phase 1 study with nasally administered Foralumab in healthy volunteers. Results exhibiting statistically significant immunomodulatory effects  on CD8 cytotoxic T - lymphocytes and other inflammatory biomarkers were observed. This Phase 1 trial, conducted at the Brigham and Women's Hospital, Harvard Medical School, Boston, MA, was a single - site, double - blind, placebo - controlled, dose - ranging study with nasally administered Foralumab at 10, 50 and 250 mcg per day, consecutively for 5 days in healthy volunteers. The treatment was well - tolerated at all doses and there were no apparent symptoms of severe toxicity. Importantly, the treatment showed significant positive effects at 50 mcg/day dose (compared to other dose and placebo groups) on T-cell subsets and inflammatory biomarkers. These data support other clinical and pre - clinical studies showing that this route of administration  is capable of inducing site - targeted immunomodulation and anti - inflammatory effects. Furthermore these pharmacodynamic data point to a clinical dose range that Tiziana intends to test in further clinical development among MS patients.
+
+Highlights of clinical and immunologic data
+
+- Nasally administered Foralumab was well tolerated and there were no apparent symptoms of severe toxicity or cytokine release syndrome.
+- Systemic levels of Foralumab were below the lower quantitation limit of 8 ng/mL suggesting that nasally administered Foralumab appears to exert its effects via nasal epithelium utilizing local and lymphatic immune systems directly.
+- Most prominent effects among cytotoxic T - cell subsets were observed in the 50mcg group compared to 10mcg, 250mcg and placebo groups.
+- The observed effects in the 50mcg dose group were the following:
+a.Statistically significant reductions from baseline in CD8_Tem cytotoxic T - cell subset through 14 days and CD8_TEMRA, CD8_GranzymeB, CD8_Perforin subsets through 21 days
+b.Statistically significant increase from baseline in CD8_naive subset through day 21
+c.Statistically significant stimulation in production of anti - inflammatory cytokine IL -  10 along with suppressed production of pro - inflammatory cytokine IFN - gamma, suggested a positive trend for immunomodulation and anti-inflammatory effect.
+ 
+These observed clinical responses on biomarkers, indicative of immunomodulation and anti - inflammatory, are consistent with the positive clinical data observed with nasally administered Foralumab in COVID-19 patients in Brazil....""Nasal administration of Foralumab is a unique approach to treat patients with neurodegenerative diseases such as progressive MS , amyotrophic lateral sclerosis (ALS) and Alzheimer's Disease (AD). This study demonstrates for the first - time that nasally administered Foralumab, at the identified optimal dose of 50 mcg/day, induces immunomodulatory effects capable of providing clinical benefit to treated subjects. These data along with results from our recently completed trial in COVID-19 patients in Brazil suggest a dose - range of 50 mcg - 150mcg could be used for future clinical development of nasally administered Foralumab...
+
+https://ir.tizianalifesciences.com//news-releases/news-release-details/tiziana-life-sci-plc-significant-immunomodulation-effects",,"Academic
+Academic
+Industry, all other pharma"," 
+ 
+United Kingdom",Immunosuppressant; CD3 antagonist,CD3 epsilon subunit of T-cell receptor complex,"Antidiabetic; GI inflammatory/bowel disorders; Hepatoprotective; Antiviral, other; Antipsoriasis; Immunosuppressant; Anti-inflammatory; Antiarthritic, immunological; Cognition enhancer; Multiple sclerosis treatment; Neurological; Neuroprotective",5.36,0.16,Americas; North America,1.0,1.0,0
+289249,Human Neural Progenitor Cells Secreting Glial Cell Line-Derived Neurotrophic Factor (CNS10-NPC-GDNF) for the Treatment of Amyotrophic Lateral Sclerosis,1,single_arm,1.0,none,open_label,non_randomized,False,False,True,60.0,cell_therapy,"['CNS10-NPC-GDNF cell implantation', 'Stereotactic surgical device']",False,True,True,intrathecal,True,False,False,False,any,36.0,18.0,,,60.0,False,False,True,True,False,True,safety,False,False,False,False,True,False,True,False,False,1,5.0,18,False,True,12,12,1,55,35,Completed,"November 29, 2024
+
+Muscle Nerve. 2024 Nov 29
+
+Diaz F, Thornton JS, Wastling SS, Asaab A, Morrow JM, Zafeiropoulos N, Bresee C, Allred P, Avalos P, Lewis RA, Baloh RH, Svendsen CN.
+
+Longitudinal Quantitative MRI Provides Responsive Outcome Measures for Early and Late Muscle Changes in ALS
+
+Results:
+Significant increases in muscle FF and decreases in CSA and RMA were seen as early as 1 month from baseline. At 6 months, the most responsive measures were muscle FF (SRMthigh = 1.85, SRMcalf = 1.39), T2m (SRMthigh = 1.2, SRMcalf = 1.71), CSA (SRMthigh = -1.58, SRMcalf = -1.14), RMA (SRMthigh = -1.77, SRMcalf = -1.28), and strength tested via ATLIS (SRMknee extension = -1.79, SRMknee flexion = -1.3). The ALSFRS-R was the least responsive at 6 months (SRM = -0.85). Muscle FF and T2m correlated with ALSFRS-R leg subscores and MRI measures demonstrated varying degrees of correlation with strength. Discussion: High responsiveness and low variability make quantitative muscle MRI a novel and complementary outcome measure for ALS clinical trials.
+
+Conclusion: High responsiveness and low variability make quantitative muscle MRI a novel and complementary outcome measure for ALS clinical trials.
+
+https://pubmed.ncbi.nlm.nih.gov/39611310",100.0,"Academic
+Academic"," 
+ ",Glial cell derived neurotrophic growth factor agonist, ,Neuroprotective,18.3,12.25,Americas; North America,1.0,1.0,0
+274911,The Impact of Respiratory Strength Training in Individuals With Amyotrophic Lateral Sclerosis (ALS),not_specified,parallel,2.0,sham,not_specified,not_specified,False,False,False,12.0,device,"['PowerLung trainer (Active Respiratory Trainer)', 'PowerLung trainer (Sham Trainer)', 'Micro Mouth Pressure Meter', 'Pulmonary Function testing', 'Videofluoroscopic swallowing study (VFSS)', 'Swallowing Quality of Life Questionnaire (SWAL-QOL)', 'Iowa Oral Pressure Instrument (IOPI)', 'Capsaicin for reflexive cough test']",False,True,False,na,False,False,False,False,any,,,,34.0,70.0,False,False,False,False,False,True,functional,False,False,False,True,False,False,False,False,True,2,3.0,13,False,True,4,5,2,10,0,Completed,,100.0,"Academic
+Cooperative Group"," 
+ ",Vanilloid receptor 1 agonist,transient receptor potential cation channel subfamily V member 1,"Analgesic, other",16.99,3.0,Americas; North America,1.0,1.0,0
+121202,Intrathecal Baclofen for Spasticity in Motor Neuron Disease: Criteria for ITB Pump Placement,not_specified,single_arm,,none,open_label,non_randomized,False,False,True,,device,['intrathecal baclofen therapy (ITB)'],True,True,False,intrathecal,True,False,False,False,any,,,,,,False,False,False,False,False,False,functional,True,False,False,False,False,False,False,False,False,0,0.0,13,False,True,0,0,1,10,15,Completed,"December 8, 2009 
+
+Presented at 20th International Symposium on ALS/MND, December 8-10, 2009, Berlin, Germany 
+Abstract# P267 
+Schweikert K, Katterer C, Wilmes S, Wasner M, Weber M 
+
+Intrathecal Baclofen for Spasticity in Motor Neuron Disease: Criteria for ITB Pump Placement 
+
+Results: 
+In all patients spasticity was reduced; no side effects were reported. Mean FIM changed from 82.5 to 84.1. One patient did not go on a permanent baclofen pump because swallowing and gait
+deteriorated under ITB, another patient because ADL and transfers did not improve.
+
+Discussion and Conclusions: 
+The pattern of muscle tone and strength varies substantially and individually in MND patients. Therefore definition of therapeutic targets with the patient and carers is crucial before starting ITB, considering especially swallowing, speech, gait, ADL, head and trunk stability, pain, positioning, transfers. A reliable evaluation requires determination of reproducible items, consistency of investigators and setting, and adequate time period. ITB is effective but not always beneficial in MND. We recommend analysis of the usefulness of ITB by means of a temporary external pump in an experienced interdisciplinary in-house rehabilitation team. This setting provides an adequate time frame and information level for patients, carers, and professionals to define if placement of a permanent ITB pump is indicated.
+
+[Search source URL with abstract #]
+http://www.mndassociation.org/wp-content/uploads/2015/02/MND2009(2882)_2309.pdf
+
+[This URL is inactive]
+http://www.mndassociation.org/document.rm?id=1691",,Academic, ,GABA B receptor agonist, ,Muscle relaxant,,,Europe; Western Europe,1.0,,0
+101532,"A Double-blind, Randomised, Parallel Group Safety and Tolerability Study of Intracerebroventricular Administration of sNN0029 to Patients with Amyotrophic Lateral Sclerosis, Using an Implanted Catheter and SynchroMed II Pump",2,parallel,2.0,placebo,double_blind,randomized,False,False,True,12.0,drug,"['sNN0029', 'Placebo']",True,True,False,intracerebroventricular,True,False,False,False,any,,18.0,75.0,,,False,False,True,False,False,True,safety,True,False,False,False,False,True,True,False,True,1,2.0,28,False,True,12,18,2,35,25,Completed,"December 5, 2014 
+
+Presented at the 25th International Symposium on ALS/MND, December 5-7, 2014, Brussels, Belgium
+Session type : Platform Communications 
+Session title: Session 3B Trials And Trial Design 
+Van Damme P , Tilkin P, Jansson K, Terryn J ,Herne N, Tousseyn T , Zachrisson O,  Almqvist P, Shafer l, Coffey R, Nuttin B, Jerling M, Bernadotte F, Haegerstr A, Robberecht W  
+
+Intracerebroventricular Delivery of  VEGF is Feasible And Safe In Patients With  Amyotrophic  Lateral Sclerosis, A Phase I Study 
+
+Results: 
+Fifteen out of eighteen patients completed the 3 month study period. The surgical procedure was well tolerated in all patients and no technical problems with catheter positionsor drug delivery arose during the study. At a maximal  tested dose of 2 µ g/day, administration of ICV VEGF resulted in sustained detectable VEGF levels in the lumbar cerebrospinal  fluid.  There were no unresolvable side effects or safety issues. The average decline in ALS FRS-R over the 3 month  study period was 0.82, 0.88 and 0.49 for the placebo, 0.2 and 0.8 µ g/day  combined and the 2 µ g/day group, respectively (p = 0.74). VEGF was also well tolerated for up to 3 years in  patients in the open label extension study.  
+
+Discussion and conclusion: 
+Our data demonstrate that long term ICV VEGF is well tolerated and safe in ALS patients and that studies to further explore safety and efficacy 
+
+(Page no # 9/56)
+http://informahealthcare.com/doi/pdf/10.3109/21678421.2014.960172",100.0,"Industry, all other pharma
+Industry, diagnostics or device","Italy
+United States",Vascular endothelial growth factor (VEGF) receptor agonist; Angiogenesis stimulant,kinase insert domain receptor,Symptomatic antidiabetic; Antianginal; Vulnerary; Neuroprotective,27.0,3.0,Europe; Western Europe,2.0,1.0,0
