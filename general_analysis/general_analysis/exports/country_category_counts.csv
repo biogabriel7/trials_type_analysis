@@ -1,0 +1,93 @@
+category,country,trials,total,percent
+Cell Therapy,Antigua and Barbuda,1,102,0.98
+Cell Therapy,Brazil,2,102,1.96
+Cell Therapy,China,9,102,8.82
+Cell Therapy,Czech Republic,1,102,0.98
+Cell Therapy,Germany,1,102,0.98
+Cell Therapy,Greece,3,102,2.94
+Cell Therapy,India,3,102,2.94
+Cell Therapy,Iran,8,102,7.84
+Cell Therapy,Israel,7,102,6.86
+Cell Therapy,Italy,5,102,4.9
+Cell Therapy,Japan,5,102,4.9
+Cell Therapy,Mexico,3,102,2.94
+Cell Therapy,Poland,7,102,6.86
+Cell Therapy,Russia,1,102,0.98
+Cell Therapy,Saudi Arabia,1,102,0.98
+Cell Therapy,South Korea,10,102,9.8
+Cell Therapy,Spain,5,102,4.9
+Cell Therapy,Turkey,1,102,0.98
+Cell Therapy,United States,29,102,28.43
+Device,Australia,1,102,0.98
+Device,Belgium,3,102,2.94
+Device,Brazil,2,102,1.96
+Device,Canada,5,102,4.9
+Device,Chile,1,102,0.98
+Device,China,2,102,1.96
+Device,Denmark,1,102,0.98
+Device,Egypt,1,102,0.98
+Device,France,13,102,12.75
+Device,Germany,1,102,0.98
+Device,Israel,1,102,0.98
+Device,Italy,8,102,7.84
+Device,Poland,2,102,1.96
+Device,Singapore,1,102,0.98
+Device,Spain,2,102,1.96
+Device,Sweden,1,102,0.98
+Device,Switzerland,1,102,0.98
+Device,Taiwan,1,102,0.98
+Device,United Arab Emirates,1,102,0.98
+Device,United Kingdom,7,102,6.86
+Device,United States,47,102,46.08
+Drug,Argentina,11,1467,0.75
+Drug,Australia,61,1467,4.16
+Drug,Austria,4,1467,0.27
+Drug,Belgium,55,1467,3.75
+Drug,Brazil,7,1467,0.48
+Drug,Bulgaria,1,1467,0.07
+Drug,Canada,83,1467,5.66
+Drug,Chile,1,1467,0.07
+Drug,China,103,1467,7.02
+Drug,Colombia,2,1467,0.14
+Drug,Czech Republic,5,1467,0.34
+Drug,Denmark,11,1467,0.75
+Drug,Estonia,1,1467,0.07
+Drug,Finland,8,1467,0.55
+Drug,France,77,1467,5.25
+Drug,Germany,73,1467,4.98
+Drug,Greece,3,1467,0.2
+Drug,Hungary,8,1467,0.55
+Drug,India,3,1467,0.2
+Drug,Iran,4,1467,0.27
+Drug,Ireland,34,1467,2.32
+Drug,Israel,14,1467,0.95
+Drug,Italy,95,1467,6.48
+Drug,Japan,75,1467,5.11
+Drug,Jordan,1,1467,0.07
+Drug,Latvia,2,1467,0.14
+Drug,Lebanon,2,1467,0.14
+Drug,Malaysia,1,1467,0.07
+Drug,Mexico,8,1467,0.55
+Drug,Montenegro,1,1467,0.07
+Drug,Netherlands,81,1467,5.52
+Drug,New Zealand,6,1467,0.41
+Drug,Norway,5,1467,0.34
+Drug,Peru,1,1467,0.07
+Drug,Poland,23,1467,1.57
+Drug,Portugal,13,1467,0.89
+Drug,Puerto Rico,4,1467,0.27
+Drug,Romania,1,1467,0.07
+Drug,Russia,9,1467,0.61
+Drug,Serbia,3,1467,0.2
+Drug,Slovakia,2,1467,0.14
+Drug,Slovenia,3,1467,0.2
+Drug,South Korea,25,1467,1.7
+Drug,Spain,47,1467,3.2
+Drug,Sweden,38,1467,2.59
+Drug,Switzerland,23,1467,1.57
+Drug,Taiwan,6,1467,0.41
+Drug,Turkey,6,1467,0.41
+Drug,Ukraine,2,1467,0.14
+Drug,United Kingdom,79,1467,5.39
+Drug,United States,335,1467,22.84
+Drug,Uzbekistan,1,1467,0.07
