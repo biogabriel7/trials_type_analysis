@@ -377,6 +377,130 @@ plot_endpoints_by_phase <- function(df, caption_note = "") {
     guides(fill = guide_legend(nrow = 2, byrow = TRUE))
 }
 
+# Detailed breakdown of Multiple Endpoints combinations by phase
+plot_multiple_endpoints_detail <- function(df, caption_note = "") {
+  df_multi <- df %>%
+    filter(!is.na(phase_for_plot), phase_for_plot != "Not specified") %>%
+    # Create detailed endpoint combinations
+    mutate(
+      endpoint_combination = pmap_chr(list(measures_alsfrs_r, measures_survival, measures_respiratory, 
+                                          measures_muscle_strength, measures_quality_of_life, 
+                                          has_biomarker_endpoints, has_pk_pd_endpoints), 
+                                     function(alsfrs, survival, respiratory, muscle, qol, biomarker, pkpd) {
+        categories <- c()
+        if (isTRUE(alsfrs)) categories <- c(categories, "ALSFRS-R")
+        if (isTRUE(survival)) categories <- c(categories, "Survival")
+        if (isTRUE(respiratory)) categories <- c(categories, "Respiratory")
+        if (isTRUE(muscle)) categories <- c(categories, "Muscle")
+        if (isTRUE(qol)) categories <- c(categories, "QoL")
+        if (isTRUE(biomarker)) categories <- c(categories, "Biomarker")
+        if (isTRUE(pkpd)) categories <- c(categories, "PK/PD")
+        
+        if (length(categories) == 0) return("Safety/Other")
+        if (length(categories) == 1) return(categories[1])
+        return(paste(sort(categories), collapse = " + "))
+      })
+    ) %>%
+    # Only keep trials with multiple endpoints
+    filter(str_detect(endpoint_combination, "\\+")) %>%
+    count(phase_for_plot, endpoint_combination, sort = TRUE) %>%
+    # Get top combinations overall first
+    group_by(endpoint_combination) %>%
+    mutate(total_n = sum(n)) %>%
+    ungroup() %>%
+    # Keep only combinations that appear in top 10 overall
+    filter(total_n >= sort(unique(total_n), decreasing = TRUE)[min(10, length(unique(total_n)))]) %>%
+    select(-total_n)
+
+  # Custom colors for phases
+  categorical_palette <- c("#8a3ffc", "#33b1ff", "#007d79", "#ff7eb6", "#fa4d56", 
+                           "#fff1f1", "#6fdc8c", "#4589ff", "#d12771", "#d2a106", 
+                           "#08bdba", "#bae6ff", "#ba4e00", "#d4bbff")
+  
+  ggplot(df_multi, aes(x = reorder(endpoint_combination, n), y = n, fill = phase_for_plot)) +
+    geom_col() +
+    geom_text(aes(label = ifelse(n >= 3, n, "")), 
+              position = position_stack(vjust = 0.5), size = 2.5, color = "white", fontface = "bold") +
+    scale_fill_manual(name = "Phase", values = categorical_palette[1:length(unique(df_multi$phase_for_plot))]) +
+    scale_y_continuous(expand = expansion(mult = c(0.02, 0.05))) +
+    coord_flip() +
+    labs(
+      title = "Multiple Endpoint Combinations by Phase",
+      x = "Endpoint Combination",
+      y = "Number of trials",
+      caption = paste0(
+        "Top combinations shown; Source: trial_features_post_process_enriched.csv",
+        if (nzchar(caption_note)) paste0("; ", caption_note) else ""
+      )
+    ) +
+    theme_classic(base_size = 12) +
+    theme(
+      panel.background = element_rect(fill = "white", colour = NA),
+      plot.background = element_rect(fill = "white", colour = NA),
+      panel.grid.major = element_blank(),
+      panel.grid.minor = element_blank(),
+      axis.text.y = element_text(size = 9),
+      legend.position = "bottom"
+    ) +
+    guides(fill = guide_legend(nrow = 1))
+}
+
+# Number of arms distribution by phase
+plot_arms_by_phase <- function(df, caption_note = "") {
+  df_arms <- df %>%
+    filter(!is.na(phase_for_plot), phase_for_plot != "Not specified",
+           !is.na(num_arms), num_arms > 0) %>%
+    # Cap extreme values for visualization
+    mutate(num_arms_capped = pmin(num_arms, 6)) %>%
+    mutate(arms_label = ifelse(num_arms_capped == 6, "6+", as.character(num_arms_capped)))
+  
+  # Summary statistics by phase
+  arms_stats <- df_arms %>%
+    group_by(phase_for_plot) %>%
+    summarise(
+      n = n(),
+      median_arms = median(num_arms, na.rm = TRUE),
+      mean_arms = mean(num_arms, na.rm = TRUE),
+      .groups = "drop"
+    )
+  
+  ggplot(df_arms, aes(x = phase_for_plot, y = num_arms_capped)) +
+    geom_jitter(alpha = 0.6, size = 1.2, width = 0.2, color = "#666666") +
+    geom_boxplot(fill = NA, color = "black", outlier.shape = NA, alpha = 0.8) +
+    geom_segment(data = arms_stats, 
+                 aes(x = as.numeric(phase_for_plot) - 0.35, 
+                     xend = as.numeric(phase_for_plot) + 0.35,
+                     y = median_arms, yend = median_arms), 
+                 color = "red", size = 1.2) +
+    geom_text(data = arms_stats,
+              aes(x = phase_for_plot, y = median_arms, 
+                  label = median_arms),
+              color = "red", size = 3, vjust = -0.5, fontface = "bold") +
+    scale_y_continuous(
+      breaks = 1:6,
+      labels = c("1", "2", "3", "4", "5", "6+"),
+      expand = expansion(mult = c(0.02, 0.05))
+    ) +
+    labs(
+      title = "Number of Treatment Arms by Phase",
+      x = "Phase",
+      y = "Number of arms",
+      caption = paste0(
+        "n=", format(nrow(df_arms), big.mark = ","),
+        "; Red lines = median; Source: trial_features_post_process_enriched.csv",
+        if (nzchar(caption_note)) paste0("; ", caption_note) else ""
+      )
+    ) +
+    theme_classic(base_size = 12) +
+    theme(
+      panel.background = element_rect(fill = "white", colour = NA),
+      plot.background = element_rect(fill = "white", colour = NA),
+      panel.grid.major = element_blank(),
+      panel.grid.minor = element_blank(),
+      axis.text.x = element_text(angle = 15, hjust = 1)
+    )
+}
+
 # -----------------------------------------------------------------------------
 # Driver
 # -----------------------------------------------------------------------------
@@ -417,6 +541,14 @@ run_all <- function() {
   # Figure 3: Primary endpoints by phase
   p3 <- plot_endpoints_by_phase(df, caption_note = caption_note)
   save_plot_pdf(p3, "viz_endpoints_by_phase.pdf", width = 9, height = 5.5)
+
+  # Figure 4: Multiple endpoints detail
+  p4 <- plot_multiple_endpoints_detail(df, caption_note = caption_note)
+  save_plot_pdf(p4, "viz_multiple_endpoints_detail.pdf", width = 10, height = 6)
+
+  # Figure 5: Number of arms by phase
+  p5 <- plot_arms_by_phase(df, caption_note = caption_note)
+  save_plot_pdf(p5, "viz_arms_by_phase.pdf", width = 8, height = 4.5)
 
   invisible(df)
 }
